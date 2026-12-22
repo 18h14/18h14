@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Soum</h1>
 
-<!--
-**19h19/19h19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">French web designer · UI & branding · FiveM</p>
 
-Here are some ideas to get you started:
+I design **clean, modern websites**, from the first idea to launch, focused on **visual identity**, **smooth animations** and **clear user experience**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+FiveM work: **Odéon** · **RivoliRP**
+
+Web design: **Pyrix** · **Soloo**, a platform dedicated to AI
+
+`Web Design` `UI Design` `Branding` `FiveM` `Canva`
+
+**Open for freelance projects** 📩
