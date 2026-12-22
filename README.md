@@ -1,6 +1,6 @@
-<h1 align="center">Soum</h1>
+![Soum](8a7526ef-248d-4d41-9136-0619d51237ce.png)
 
-<p align="center">French web designer · UI & branding · FiveM</p>
+<p align="center">French web developer & designer · UI & branding · FiveM</p>
 
 I design **clean, modern websites**, from the first idea to launch, focused on **visual identity**, **smooth animations** and **clear user experience**.
 
