@@ -6,7 +6,7 @@ I design **clean, modern websites**, from the first idea to launch, focused on *
 
 FiveM work: **Odéon** · **RivoliRP**
 
-Web design: **Pyrix** · **Soloo**, a platform dedicated to AI
+Web design: **[Pyrix](https://pyrix.fr)** · **Soloo**, a platform dedicated to AI
 
 `Web Design` `UI Design` `Branding` `FiveM` `Canva`
 
